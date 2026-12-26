@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews & Gallery | Shreeji Dental Clinic Vadodra</title>
+    <meta
+      name="description"
+      content="Reviews and smile gallery for Shreeji Dental Clinic Vadodra. Read client testimonials and view before & after smile transformations. 4.7 rating from 239 Google reviews."
+    />
+
+    <!-- Open Graph / Social Tags -->
+    <meta
+      property="og title"
+      content="Reviews & Gallery | Shreeji Dental Clinic Vadodra"
+    />
+    <meta
+      property="og description"
+      content="Reviews and smile gallery for Shreeji Dental Clinic Vadodra. 4.7 rating from 239 Google reviews."
+    />
+    <meta
+      property="og type"
+      content="website"
+    />
+    <meta
+      property="og url"
+      content="https://shreeji-dental-clinic-vadodra.reviews.html"
+    />
+    <meta
+      property="og image"
+      content="https://example.com/shreeji-thumbnail.jpg"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN with design tokens -->
+    <script
+      src="https://cdn.tailwindcss.com"
+      id="tailwind-cdn"
+    ></script>
+    <script>
+      // Tailwind config with exact design tokens from design.json
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2D5A3C",
+              secondary: "#4A90E2",
+              accent: "#FF6B6B",
+              surface: "#F8FAFC",
+              ink: "#0F172A",
+            },
+            fontFamily: {
+              heading: ["Fraunces", "serif"],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Inline critical CSS (compact, no build step) -->
+    <style>
+      :root { --radius: 0.75rem; }
+      .radius { border-radius: var(--radius); }
+      .shadow-style { box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -2px rgb(0 0 0 / 0.1); }
+      .aspect-four-three { aspect-ratio: 4 / 3; }
+      .btn { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+      .btn:active { transform: scale(0.98); }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+    <!-- ========================= STICKY HEADER ========================= -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-2">
+          <!-- Inline SVG Brand Icon -->
+          <svg
+            class="h-8 w-8 text-primary"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+          <h1 class="text-2xl font-heading font-semibold tracking-tight">
+            Shreeji Dental Clinic Vadodra
+          </h1>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            href="index.html"
+            class="text-slate-600 hover:text-primary transition-colors text-sm font-medium"
+          >Home</a>
+          <a
+            href="about.html"
+            class="text-slate-600 hover:text-primary transition-colors text-sm font-medium"
+          >About</a>
+          <a
+            href="services.html"
+            class="text-slate-600 hover:text-primary transition-colors text-sm font-medium"
+          >Services</a>
+          <a
+            href="reviews.html"
+            class="text-primary border-b-2 border-primary/40"
+          >Reviews</a>
+          <a
+            href="contact.html"
+            class="text-slate-600 hover:text-primary transition-colors text-sm font-medium"
+          >Contact</a>
+        </nav>
+
+        <!-- CTA Buttons -->
+        <div class="flex items-center gap-3">
+          <a
+            href="tel:081416 98421"
+            class="btn inline-flex items-center rounded-md px-4 py-2 text-sm font-medium text-primary bg-primary/10 hover:bg-primary/20"
+          >
+            <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+            </svg>
+            Call Now
+          </a>
+          <a
+            href="contact.html"
+            class="btn inline-flex items-center rounded-md px-4 py-2 text-sm font-medium text-secondary bg-secondary/10 hover:bg-secondary/20"
+          >
+            <svg class="h-4 w-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+            </svg>
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ========================= MOBILE DRAWER ========================= -->
+    <div
+      id="mobileDrawer"
+      class="fixed inset-0 z-40 hidden bg-white transform transition-transform duration-300 ease-out md:hidden"
+    >
+      <div class="flex flex-col h-full p-6 pt-16">
+        <button
+          id="mobileMenuToggle"
+          class="absolute top-4 right-4 p-2 text-slate-500 hover:text-primary transition-colors"
+          aria-label="Close menu"
+        >
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        <nav class="flex flex-col gap-6">
+          <a
+            href="index.html"
+            class="text-lg font-medium text-ink hover:text-primary transition-colors"
+          >Home</a>
+          <a
+            href="about.html"
+            class="text-lg font-medium text-ink hover:text-primary transition-colors"
+          >About</a>
+          <a
+            href="services.html"
+            class="text-lg font-medium text-ink hover:text-primary transition-colors"
+          >Services</a>
+          <a
+            href="reviews.html"
+            class="text-primary font-medium"
+          >Reviews</a>
+          <a
+            href="contact.html"
+            class="text-lg font-medium text-ink hover:text-primary transition-colors"
+          >Contact</a>
+        </nav>
+
+        <div class="mt-auto pt-4 border-t border-slate-200/30">
+          <a
+            href="tel:081416 98421"
+            class="w-full text-primary text-center py-3 text-sm font-medium"
+          >
+            Call Now
+          </a>
+          <a
+            href="contact.html"
+            class="w-full text-secondary text-center py-3 text-sm font-medium mt-3"
+          >
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================= MAIN CONTENT ========================= -->
+    <main class="pt-20 pb-32">
+
+      <!-- =========== RATING & TRUST SUMMARY BANNER =========== -->
+      <section class="max-w-7xl mx-auto px-6 pb-12">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6 items-center">
+          <!-- Rating Display -->
+          <div class="lg:col-span-2">
+            <div class="flex items-center gap-2 mb-2">
+              <svg
+                class="h-6 w-6 text-accent"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 6v6l4 2m0 0v6l-4 2m4-4H4m0 0l4-2m0 0l-4-2m4 4H12m0 0l4 2m0 0l-4 2M4.02 4.02l1.42 1.42M4.02 20.98l1.42-1.42M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                />
+              </svg>
+              <span class="text-3xl font-heading font-bold tracking-tight">4.7</span>
+            </div>
+            <p class="text-sm text-slate-500">
+              <span class="font-medium">239</span> Google Reviews
+            </p>
+          </div>
+
+          <!-- Trust Badge -->
+          <div class="lg:col-span-2 flex items-center justify-center py-4 rounded-2xl bg-primary/5 text-primary">
+            <span class="text-sm font-medium">
+              Verified Quality Clinic
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========== FEATURED CLIENT HIGHLIGHT CARDS =========== -->
+      <section class="max-w-7xl mx-auto px-6 pb-12">
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Card 1 -->
+          <article
+            class="group rounded-2xl bg-white p-5 shadow-style hover:shadow-xl transition-shadow"
+          >
+            <div class="flex items-start gap-3">
+              <div
+                class="flex-shrink-0 rounded-full bg-primary/10 w-10 h-10 flex items-center justify-center"
+              >
+                <svg
+                  class="h-5 w-5 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6v6l4 2m-4-4h8l-2-2M7.83 7.83l5.06 5.06a2 2 0 01-2.83 2.83l-5.06-5.06a2 2 0 010-2.83z"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm text-slate-500 line-clamp-2">
+                  Comprehensive care for all ages focusing on prevention and oral
+                  health. Maintain long-term dental wellness and avoid complex
+                  treatments.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="group rounded-2xl bg-white p-5 shadow-style hover:shadow-xl transition-shadow"
+          >
+            <div class="flex items-start gap-3">
+              <div
+                class="flex-shrink-0 rounded-full bg-primary/10 w-10 h-10 flex items-center justify-center"
+              >
+                <svg
+                  class="h-5 w-5 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6v6l4 2m-4-4h8l-2-2M7.83 7.83l5.06 5.06a2 2 0 01-2.83 2.83l-5.06-5.06a2 2 0 010-2.83z"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm text-slate-500 line-clamp-2">
+                  Transform your smile with professional whitening and veneers.
+                  Boost confidence with a brighter, straighter, and more radiant
+                  smile.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            class="group rounded-2xl bg-white p-5 shadow-style hover:shadow-xl transition-shadow"
+          >
+            <div class="flex items-start gap-3">
+              <div
+                class="flex-shrink-0 rounded-full bg-primary/10 w-10 h-10 flex items-center justify-center"
+              >
+                <svg
+                  class="h-5 w-5 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6v6l4 2m-4-4h8l-2-2M7.83 7.83l5.06 5.06a2 2 0 01-2.83 2.83l-5.06-5.06a2 2 0 010-2.83z"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm text-slate-500 line-clamp-2">
+                  Clear aligners and braces to straighten teeth discreetly and
+                  effectively. Achieve a perfectly aligned smile with modern,
+                  comfortable treatment.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 (if needed) -->
+          <article
+            class="group rounded-2xl bg-white p-5 shadow-style hover:shadow-xl transition-shadow"
+          >
+            <div class="flex items-start gap-3">
+              <div
+                class="flex-shrink-0 rounded-full bg-primary/10 w-10 h-10 flex items-center justify-center"
+              >
+                <svg
+                  class="h-5 w-5 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6v6l4 2m-4-4h8l-2-2M7.83 7.83l5.06 5.06a2 2 0 01-2.83 2.83l-5.06-5.06a2 2 0 010-2.83z"
+                  />
+                </svg>
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm text-slate-500 line-clamp-2">
+                  Permanent tooth replacement solutions that look and feel natural.
+                  Restore full chewing function and prevent bone loss with lasting
+                  results.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========== GALLERY SHOWCASE GRID =========== -->
+      <section class="max-w-7xl mx-auto px-6 pb-12">
+        <div class="grid grid-cols-2 gap-4">
+          <!-- Gallery Item 1 -->
+          <div
+            class="group aspect-[4/3] rounded-lg overflow-hidden bg-slate-200/30"
+          >
+            <img
+              src="https://example.com/placeholder-smile-1.jpg"
+              alt="Smile transformation showcase"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.parentElement.style.background='linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%)';this.style.display='none';this.nextElementSibling.classList.remove('hidden')"
+            />
+            <div
+              class="absolute inset-0 flex flex-col justify-end px-4 py-2 text-left text-sm"
+            >
+              <span class="text-accent font-medium">Before & After</span>
+              <p class="mt-1 line-clamp-2">Complete smile makeover</p>
+            </div>
+            <div
+              class="absolute inset-0 hidden flex items-end px-4 py-2 text-left text-sm bg-gradient-to-t from-black/60 to-transparent"
+            >
+              <span class="font-medium">View Case</span>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2 -->
+          <div
+            class="group aspect-[4/3] rounded-lg overflow-hidden bg-slate-200/30"
+          >
+            <img
+              src="https://example.com/placeholder-smile-2.jpg"
+              alt="Cosmetic dentistry showcase"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.parentElement.style.background='linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%)';this.style.display='none';this.nextElementSibling.classList.remove('hidden')"
+            />
+            <div
+              class="absolute inset-0 flex flex-col justify-end px-4 py-2 text-left text-sm"
+            >
+              <span class="text-accent font-medium">Cosmetic</span>
+              <p class="mt-1 line-clamp-2">Teeth whitening results</p>
+            </div>
+            <div
+              class="absolute inset-0 hidden flex items-end px-4 py-2 text-left text-sm bg-gradient-to-t from-black/60 to-transparent"
+            >
+              <span class="font-medium">See More</span>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3 -->
+          <div
+            class="group aspect-[4/3] rounded-lg overflow-hidden bg-slate-200/30"
+          >
+            <img
+              src="https://example.com/placeholder-smile-3.jpg"
+              alt="Orthodontics showcase"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              onerror="this.onerror=null;this.parentElement.style.background='linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%)';this.style.display='none';this.nextElementSibling.classList.remove('hidden')"
+            />
+            <div
+              class="absolute inset-0 flex flex-col justify-end px-4 py-2 text-left text-sm"
+            >
+              <span class="text-accent font-medium">Orthodontics</span>
+              <p class="mt-1 line-clamp-2">Clear aligner progress</p>
+            </div>
+            <div
+              class="absolute inset-0 hidden flex items-end px-4 py-2 text-left text-sm bg-gradient-to-t from-black/60 to-transparent"
+            >
+              <span class="font-medium">Watch Case</span>
+            </div>
+          </div>
+
+          <!-- Gallery Item 4 -->
+          <div
+            class="group aspect-[4/3] rounded-lg overflow-hidden bg-slate-200/30"
+          >
+            <!-- Rich CSS/SVG showcase card fallback -->
+            <div
+              class="w-full h-full flex flex-col justify-end px-4 py-2 text-left text-sm bg-gradient-to-t from-primary/20 to-transparent"
+            >
+              <span class="text-primary font-medium">General Dentistry</span>
+              <p class="mt-1 line-clamp-2">Comprehensive oral care</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 5 -->
+          <div
+            class="group aspect-[4/3] rounded-lg overflow-hidden bg-slate-200/30"
+          >
+            <!-- Rich CSS/SVG showcase card fallback -->
+            <div
+              class="w-full h-full flex flex-col justify-end px-4 py-2 text-left text-sm bg-gradient-to-t from-secondary/20 to-transparent"
+            >
+              <span class="text-secondary font-medium">Pediatric Care</span>
+              <p class="mt-1 line-clamp-2">Gentle children's dentistry</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 6 -->
+          <div
+            class="group aspect-[4/3] rounded-lg overflow-hidden bg-slate-200/30"
+          >
+            <!-- Rich CSS/SVG showcase card fallback -->
+            <div
+              class="w-full h-full flex flex-col justify-end px-4 py-2 text-left text-sm bg-gradient-to-t from-accent/20 to-transparent"
+            >
+              <span class="text-accent font-medium">Emergency Care</span>
+              <p class="mt-1 line-clamp-2">Prompt relief & treatment</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========== CTA SECTION =========== -->
+      <section class="max-w-7xl mx-auto px-6 pb-20">
+        <div class="grid max-w-md mx-auto grid-cols-1 gap-4 sm:grid-cols-2">
+          <div
+            class="rounded-2xl bg-primary p-6 shadow-style text-center"
+          >
+            <h2 class="text-xl font-heading font-bold text-white mb-3">
+              Ready for a Healthier Smile?
+            </h2>
+            <p class="text-white/80 text-sm mb-6">
+              Book your consultation today and join 239 satisfied patients.
+            </p>
+            <div class="space-y-3">
+              <a
+                href="contact.html"
+                class="btn w-full rounded-md px-6 py-3 text-sm font-medium text-primary bg-primary hover:bg-primary/90"
+              >
+                Schedule Appointment
+              </a>
+              <a
+                href="tel:081416 98421"
+                class="btn w-full rounded-md px-6 py-3 text-sm font-medium text-secondary bg-secondary/10 hover:bg-secondary/20"
+              >
+                Call Now: 081416 98421
+              </a>
+            </div>
+          </div>
+
+          <!-- Map Embed (optional compact) -->
+          <div
+            class="rounded-2xl bg-white p-6 shadow-style"
+            style="height: 300px;"
+          >
+            <iframe
+              class="w-full h-full rounded-2xl object-cover"
+              src="https://maps.google.com/maps?q=Shreeji%20Dental%20Clinic%20Vadodra%20bus%20depot%2C%20C%20140%2C%20Channi%20Main%20road%2C%20beside%20Ambica%20Electronics%2C%20near%20nizampura%2C%20Giriraj%20Society%2C%20Swaminarayan%20Nagar%2C%20Nizampura%2C%20Vadodara%2C%20Gujarat%20390024&output=embed"
+              style="border: 0; width: 100%; height: 100%;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================= IDENTICAL FOOTER ========================= -->
+    <footer class="bg-ink text-white">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-12 mb-10">
+          <!-- Brand & Summary -->
+          <div class="lg:col-span-2">
+            <div class="flex items-center gap-2 mb-4">
+              <svg
+                class="h-6 w-6 text-primary"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+              <span class="text-xl font-heading font-semibold">Shreeji Dental Clinic</span>
+            </div>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Comprehensive dental care for your entire family. We combine
+              expertise with compassion to create healthy, beautiful smiles in a
+              comfortable environment.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="font-medium text-slate-300 mb-4">Quick Links</h4>
+            <ul class="space-y-3 text-slate-300 text-sm">
+              <li>
+                <a
+                  href="index.html"
+                  class="hover:text-primary transition-colors"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="hover:text-primary transition-colors"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="hover:text-primary transition-colors"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="reviews.html"
+                  class="hover:text-primary transition-colors"
+                  >Reviews</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="hover:text-primary transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Address & Contact -->
+          <div>
+            <h4 class="font-medium text-slate-300 mb-4">Location</h4>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              bus depot, C 140, Channi Main road, beside Ambica Electronics,
+              near nizampura, Giriraj Society, Swaminarayan Nagar, Nizampura,
+              Vadodara, Gujarat 390024
+            </p>
+            <p class="text-slate-300 text-sm mt-2">
+              <svg
+                class="h-4 w-4 mr-2 inline-top text-primary"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4v16m8-8H4"
+                />
+              </span>
+              081416 98421
+            </p>
+            <p class="text-slate-300 text-sm mt-2">
+              Mon - Sat: By Appointment / Call for Hours
+            </p>
+          </div>
+
+          <!-- Social / Copyright -->
+          <div>
+            <p class="text-slate-400 text-xs mt-6">
+              &copy; 2024 Shreeji Dental Clinic Vadodra. All rights reserved.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========================= BOTTOM SCRIPTS ========================= -->
+    <script>
+      // Mobile menu toggle
+      const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+
+      if (mobileMenuToggle && mobileDrawer) {
+        mobileMenuToggle.addEventListener("click", function () {
+          const isOpen =
+            mobileDrawer.classList.contains("-translate-x-full") === false;
+          if (isOpen) {
+            mobileDrawer.classList.add("-translate-x-full");
+          } else {
+            mobileDrawer.classList.remove("-translate-x-full");
+          }
+        });
+      }
+
+      // Close drawer on nav link click
+      document
+        .querySelectorAll("#mobileDrawer a")
+        .forEach((link) =>
+          link.addEventListener("click", () => {
+            mobileDrawer.classList.add("-translate-x-full");
+          })
+        );
+    </script>
+
+    <script>
+      // IntersectionObserver scroll reveal
+      const revealElements = document.querySelectorAll(
+        '.reveal, .gallery-item, .highlight-card'
+      );
+
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        {
+          threshold: 0.1,
+          rootMargin: "0px 0px -50px 0px",
+        }
+      );
+
+      revealElements.forEach((el) => {
+        // Ensure visible by default if JS lags or element already in viewport
+        el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+        el.style.opacity = "1";
+        el.style.transform = "translateY(0)";
+        revealObserver.observe(el);
+      });
+    </script>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/918141698421"
+      class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-green-500 p-2 hover:bg-green-600 transition-colors"
+      target="_blank"
+      aria-label="WhatsApp Shreeji Dental Clinic"
+    >
+      <svg
+        class="h-5 w-5 text-white"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M18.362 5.328a9.29 9.29 0 00-2.059-.575 9.23 9.23 0 00-2.597-1.617 9.23 9.23 0 00-2.738.557 9.22 9.22 0 00-1.127 2.228 9.26 9.26 0 00-1.058 2.498 9.18 9.18 0 00-.317 1.947 9.16 9.16 0 00.163 2.45 9.08 9.08 0 001.288 2.018 9.18 9.18 0 002.541.85 9.25 9.25 0 002.833-.53 9.22 9.22 0 002.764-1.826 9.15 9.15 0 00.99-2.367 9.05 9.05 0 001.168-2.055 9.23 9.23 0 001.98-1.05 9.17 9.17 0 002.277-.389 9.07 9.07 0 002.394.837 9.14 9.14 0 001.827 2.217 9.06 9.06 0 001.03 2.658 9.19 9.19 0 00.608 2.868 9.12 9.12 0 001.195 2.938 9.04 9.04 0 00.741 2.367 8.96 8.96 0 001.319 2.138 9.06 9.06 0 00.651 2.53 9.06 9.06 0 002.222.634 9.22 9.22 0 002.288-.385 9.17 9.17 0 001.66-2.357 9.02 9.02 0 001.23-2.117 9.03 9.03 0 001.968-.527 9.18 9.18 0 002.278.89 9.15 9.15 0 002.048 1.668 9.16 9.16 0 001.293.753 9.23 9.23 0 002.137 1.888 9.17 9.17 0 001.117 2.61 9.09 9.09 0 00.828 2.75 9.06 9.06 0 001.208 2.627 9.17 9.17 0 00.637 2.777 9.08 9.08 0 001.539 2.437 9.15 9.15 0 00.908 2.815 9.09 9.09 0 00.615 2.931 9.17 9.17 0 001.808 2.156 9.12 9.12 0 00.714 2.627 9.08 9.08 0 001.798.517 9.14 9.14 0 002.188-.367 9.12 9.12 0 001.967-1.446 9.11 9.11 0 001.625-2.135 9.09 9.09 0 001.048-2.252 9.09 9.09 0 00.697-2.318 9.15 9.15 0 001.728-1.418 9.18 9.18 0 002.143-.388 9.13 9.13 0 002.408.617 9.18 9.18 0 002.295-1.617 9.09 9.09 0 001.893-2.167 9.1 9.1 0 001.197-2.332 9.18 9.18 0 00.741-2.408 9.15 9.15 0 001.017-2.536z"
+        />
+      </svg>
+      WhatsApp
+    </a>
+  </body>
+</html>

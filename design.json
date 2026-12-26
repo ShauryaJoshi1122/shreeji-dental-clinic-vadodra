@@ -1,0 +1,48 @@
+{
+  "niche": "dental-clinic",
+  "tone": "trustworthy, modern, caring",
+  "tagline": "Healthy smiles start here",
+  "primary_hex": "#2D5A3C",
+  "secondary_hex": "#4A90E2",
+  "accent_hex": "#FF6B6B",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SD",
+  "services": [
+    {
+      "name": "General Dentistry",
+      "short": "Comprehensive care for all ages focusing on prevention and oral health.",
+      "benefit": "Maintain long-term dental wellness and avoid complex treatments."
+    },
+    {
+      "name": "Cosmetic Dentistry",
+      "short": "Transform your smile with professional whitening and veneers.",
+      "benefit": "Boost confidence with a brighter, straighter, and more radiant smile."
+    },
+    {
+      "name": "Orthodontics",
+      "short": "Clear aligners and braces to straighten teeth discreetly and effectively.",
+      "benefit": "Achieve a perfectly aligned smile with modern, comfortable treatment."
+    },
+    {
+      "name": "Dental Implants",
+      "short": "Permanent tooth replacement solutions that look and feel natural.",
+      "benefit": "Restore full chewing function and prevent bone loss with lasting results."
+    },
+    {
+      "name": "Pediatric Dentistry",
+      "short": "Gentle dental care tailored specifically for children's unique needs.",
+      "benefit": "Establish positive dental habits early for a lifetime of healthy teeth."
+    },
+    {
+      "name": "Emergency Care",
+      "short": "Prompt relief for sudden tooth pain, trauma, or urgent oral issues.",
+      "benefit": "Quick, effective treatment to alleviate pain and restore comfort immediately."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

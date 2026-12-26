@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Shreeji Dental Clinic Vadodra</title>
+  <meta name="description" content="Shreeji Dental Clinic Vadodra - Comprehensive General, Cosmetic, Orthodontics, Implants, Pediatric and Emergency dental care services. Book an appointment today.">
+  
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Services | Shreeji Dental Clinic Vadodra">
+  <meta property="og:description" content="Comprehensive dental care services in Vadodara. Book an appointment online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shreeji-dental-clinic.com/services.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1506822857143-8d23099f0d8e?w=1200&h=630&fit=crop">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Services | Shreeji Dental Clinic Vadodra">
+  <meta name="twitter:description" content="Comprehensive dental care services in Vadodara. Book an appointment online.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN with design tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2D5A3C',
+            secondary: '#4A90E2',
+            accent: '#FF6B6B',
+            surface: '#F8FAFC',
+            ink: '#0F172A'
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-heading font-bold tracking-tight">Shreeji Dental Clinic Vadodra</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="text-primary font-medium border-b-2 border-primary">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:081416 98421" class="inline-flex items-center px-4 py-2 border border-primary text-primary text-sm font-medium rounded-md hover:bg-primary/10 transition-all">
+          <svg class="h-4 w-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8 8 0 0 0 1.67.55 2 2 0 0 1 2 1.95 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+</header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div class="mobile-drawer fixed inset-y-0 right-0 w-64 bg-primary h-full transform translate-x-full transition-transform duration-300 z-40">
+    <div class="h-full flex flex-col p-6">
+      <button class="absolute top-4 right-4 text-white text-2xl font-bold" id="mobileCloseBtn">&times;</button>
+      <a href="index.html" class="block py-3 px-2 text-lg font-semibold text-primary hover:underline">Home</a>
+      <a href="about.html" class="block py-3 px-2 text-lg font-semibold text-secondary hover:underline">About</a>
+      <a href="services.html" class="block py-3 px-2 text-lg font-semibold text-accent hover:underline">Services</a>
+      <a href="reviews.html" class="block py-3 px-2 text-lg font-semibold text-secondary hover:underline">Reviews</a>
+      <a href="contact.html" class="block py-3 px-2 text-lg font-semibold text-primary hover:underline">Contact</a>
+      <div class="mt-auto pt-6 border-t border-slate-200/50">
+        <a href="tel:081416 98421" class="block py-3 px-2 text-lg font-medium text-primary hover:underline">Call Now: 081416 98421</a>
+        <a href="https://wa.me/918141698421" class="block py-3 px-2 text-lg font-medium text-accent hover:underline">WhatsApp: 918141698421</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= SERVICES HERO ========================= -->
+  <section class="pt-32 pb-24 md:pt-48 md:pb-32 bg-gradient-to-b from-primary via-secondary/10 to-surface">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-black tracking-tight text-ink mb-4">Specialized Dental Services</h1>
+      <p class="text-xl md:text-2xl text-slate-300 max-w-2xl mx-auto leading-relaxed">Comprehensive care tailored to every smile need. From prevention to transformation, restore your oral health with confidence.</p>
+    </div>
+  </section>
+
+  <!-- ========================= SERVICE CARDS GRID ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- General Dentistry -->
+        <article class="group border rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="h-12 w-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">General Dentistry</h3>
+          <p class="text-slate-600 leading-relaxed">Comprehensive care for all ages focusing on prevention and oral health.</p>
+          <p class="text-slate-500 text-sm mt-3">Benefit: Maintain long-term dental wellness and avoid complex treatments.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+            Book This Service
+          </a>
+        </article>
+
+        <!-- Cosmetic Dentistry -->
+        <article class="group border rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="h-12 w-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Cosmetic Dentistry</h3>
+          <p class="text-slate-600 leading-relaxed">Transform your smile with professional whitening and veneers.</p>
+          <p class="text-slate-500 text-sm mt-3">Benefit: Boost confidence with a brighter, straighter, and more radiant smile.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+            Book This Service
+          </a>
+        </article>
+
+        <!-- Orthodontics -->
+        <article class="group border rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="h-12 w-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Orthodontics</h3>
+          <p class="text-slate-600 leading-relaxed">Clear aligners and braces to straighten teeth discreetly and effectively.</p>
+          <p class="text-slate-500 text-sm mt-3">Benefit: Achieve a perfectly aligned smile with modern, comfortable treatment.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+            Book This Service
+          </a>
+        </article>
+
+        <!-- Dental Implants -->
+        <article class="group border rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="h-12 w-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Dental Implants</h3>
+          <p class="text-slate-600 leading-relaxed">Permanent tooth replacement solutions that look and feel natural.</p>
+          <p class="text-slate-500 text-sm mt-3">Benefit: Restore full chewing function and prevent bone loss with lasting results.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+            Book This Service
+          </a>
+        </article>
+
+        <!-- Pediatric Dentistry -->
+        <article class="group border rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="h-12 w-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Pediatric Dentistry</h3>
+          <p class="text-slate-600 leading-relaxed">Gentle dental care tailored specifically for children's unique needs.</p>
+          <p class="text-slate-500 text-sm mt-3">Benefit: Establish positive dental habits early for a lifetime of healthy teeth.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+            Book This Service
+          </a>
+        </article>
+
+        <!-- Emergency Care -->
+        <article class="group border rounded-2xl bg-white p-6 hover:shadow-lg hover:shadow-slate-900/5 transition-shadow duration-300">
+          <div class="h-12 w-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="h-6 w-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Emergency Care</h3>
+          <p class="text-slate-600 leading-relaxed">Prompt relief for sudden tooth pain, trauma, or urgent oral issues.</p>
+          <p class="text-slate-500 text-sm mt-3">Benefit: Quick, effective treatment to alleviate pain and restore comfort immediately.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-md hover:bg-accent/90 transition-all">
+            Book This Service
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HOW IT WORKS ========================= -->
+  <section class="py-24 md:py-32 bg-secondary/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid max-w-2xl mx-auto grid-cols-1 gap-6 md:grid-cols-3 items-center">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-primary flex items-center justify-center mb-4">
+            <svg class="h-7 w-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">1. Reach Out / Book</h3>
+          <p class="text-slate-600">Schedule your appointment through our easy booking system or give us a call.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-secondary flex items-center justify-center mb-4">
+            <svg class="h-7 w-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">2. Consultation / Visit</h3>
+          <p class="text-slate-600">Visit our clinic for a thorough examination and personalized treatment plan.</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-accent flex items-center justify-center mb-4">
+            <svg class="h-7 w-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">3. Quality Delivery &amp; Follow-up</h3>
+          <p class="text-slate-600">Receive premium dental care with ongoing support for lasting oral health.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= INTERACTIVE FAQ ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-heading font-bold text-ink mb-4">Frequently Asked Questions</h2>
+        <p class="text-slate-500 max-w-2xl mx-auto">Find answers to common questions about our services and what to expect.</p>
+      </div>
+      <div class="space-y-2">
+        <!-- FAQ 1 -->
+        <div class="border rounded-2xl bg-white overflow-hidden">
+          <div class="p-6 cursor-pointer select-none flex items-center justify-between border-b" data-answer="answer-1">
+            <div>
+              <h3 class="font-heading font-medium text-primary">Do you accept dental insurance?</h3>
+              <span class="text-slate-400 text-sm">+</span>
+            </div>
+            <svg class="w-5 h-5 text-slate-400 transition-transform" data-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <div id="answer-1" class="p-6 hidden text-slate-600">
+            Yes, we accept most major dental insurance plans. Our team can help verify your benefits and file claims on your behalf. We also offer flexible payment plans for treatment.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="border rounded-2xl bg-white overflow-hidden">
+          <div class="p-6 cursor-pointer select-none flex items-center justify-between border-b" data-answer="answer-2">
+            <div>
+              <h3 class="font-heading font-medium text-primary">How often should I visit the dentist?</h3>
+              <span class="text-slate-400 text-sm">+</span>
+            </div>
+            <svg class="w-5 h-5 text-slate-400 transition-transform" data-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <div id="answer-2" class="p-6 hidden text-slate-600">
+            We recommend visiting every 6 months for routine check-ups and cleanings. However, based on your oral health status, we may suggest a different frequency.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="border rounded-2xl bg-white overflow-hidden">
+          <div class="p-6 cursor-pointer select-none flex items-center justify-between border-b" data-answer="answer-3">
+            <div>
+              <h3 class="font-heading font-medium text-primary">What should I do for a dental emergency?</h3>
+              <span class="text-slate-400 text-sm">+</span>
+            </div>
+            <svg class="w-5 h-5 text-slate-400 transition-transform" data-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <div id="answer-3" class="p-6 hidden text-slate-600">
+            For dental emergencies, contact us immediately. We offer same-day emergency appointments. For severe pain, swelling, or trauma, seek care promptly.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="border rounded-2xl bg-white overflow-hidden">
+          <div class="p-6 cursor-pointer select-none flex items-center justify-between border-b" data-answer="answer-4">
+            <div>
+              <h3 class="font-heading font-medium text-primary">Are dental X-rays safe?</h3>
+              <span class="text-slate-400 text-sm">+</span>
+            </div>
+            <svg class="w-5 h-5 text-slate-400 transition-transform" data-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <div id="answer-4" class="p-6 hidden text-slate-600">
+            Yes, modern dental X-rays are very safe. We use digital X-rays which reduce radiation exposure by up to 90% compared to traditional film X-rays. Lead aprons provide additional protection.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="border rounded-2xl bg-white overflow-hidden">
+          <div class="p-6 cursor-pointer select-none flex items-center justify-between border-b" data-answer="answer-5">
+            <div>
+              <h3 class="font-heading font-medium text-primary">Do you offer sedation for anxious patients?</h3>
+              <span class="text-slate-400 text-sm">+</span>
+            </div>
+            <svg class="w-5 h-5 text-slate-400 transition-transform" data-icon="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <div id="answer-5" class="p-6 hidden text-slate-600">
+            Yes, we offer sedation options for anxious patients including nitrous oxide (laughing gas) and oral sedation. Discuss your concerns with us during your consultation.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FLOATING WHATSAPP ========================= -->
+  <a href="https://wa.me/918141698421" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-primary text-white rounded-full p-3 hover:bg-accent/90 transition-all shadow-lg shadow-slate-900/5" aria-label="WhatsApp us">
+    <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.5 14.5c-.66 0-1.2.53-1.2 1.2v3h3c.66 0 1.2-.53 1.2-1.2v-3c0-.66-.53-1.2-1.2-1.2zm-4.8 0c-.66 0-1.2.53-1.2 1.2v3h3c.66 0 1.2-.53 1.2-1.2v-3c0-.66-.53-1.2-1.2-1.2zm11.56-6.08c-.28.57-.49 1.23-.64 1.95a7.84 7.84 0 0 1-.37 2.12 9.85 9.85 0 0 1-.52.85 6.11 6.11 0 0 1-.73.37 4.95 4.95 0 0 1-.92-.23 8.09 8.09 0 0 1-.79-1.05 4.49 4.49 0 0 1-.51-1.35 3.36 3.36 0 0 1-.3-1.73c0-.53.21-1.01.55-1.43a3.66 3.66 0 0 0-.46-1.81 2.86 2.86 0 0 0-1.07-.5c-.52 0-.91.26-1.18.68a2.86 2.86 0 0 0-.3 1.23.8.8 0 0 0 .57.76 2.13 2.13 0 0 0 .88-.5 2.05 2.05 0 0 0-.43-1.08 3.16 3.16 0 0 0-1.04-.67zM12 5.38a5.93 5.93 0 0 0-2.37 1.68 3.8 3.8 0 0 0-.93.56 2.4 2.4 0 0 0-.68.37 2.12 2.12 0 0 0-.32 1.08 2.88 2.88 0 0 0-.27 1.55c0 .52.23 1.01.59 1.43a2.6 2.6 0 0 0 .68 1.07 2.46 2.46 0 0 0 .42 1.48c.03.53.12.88.27 1.18a2.12 2.12 0 0 0 1.04.77 3.97 3.97 0 0 1 1.18.37 3.67 3.67 0 0 1 1.03.11c.52 0 .99-.21 1.36-.56a2.92 2.92 0 0 0 .65-1.38 2.54 2.54 0 0 0 .19-1.65 2.18 2.18 0 0 0-.47-1.36 2.54 2.54 0 0 0-1.02-.36z"/>
+    </svg>
+    WhatsApp
+  </a>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-ink text-white py-16 border-t border-slate-900/20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-8">
+        <!-- Brand -->
+        <div class="col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="h-8 w-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-xl font-heading font-bold">Shreeji Dental Clinic Vadodra</span>
+          </div>
+          <p class="text-slate-400 text-sm">Comprehensive dental care for your entire family.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-medium text-sm mb-3">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Home</a></li>
+            <li><a href="about.html" class="text-slate-400 hover:text-primary transition-colors text-sm">About</a></li>
+            <li><a href="services.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Services</a></li>
+            <li><a href="reviews.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Reviews</a></li>
+            <li><a href="contact.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Address -->
+        <div>
+          <h4 class="font-medium text-sm mb-3">Address</h4>
+          <p class="text-slate-400 text-sm line-clamp-3">
+            bus depot, C 140, Channi Main road, beside Ambica Electronics, near nizampura, Giriraj Society, Swaminarayan Nagar, Nizampura, Vadodara, Gujarat 390024
+          </p>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="font-medium text-sm mb-3">Contact</h4>
+          <ul class="space-y-2 text-slate-400 text-sm">
+            <li><a href="tel:081416 98421" class="hover:text-primary transition-colors">081416 98421</a></li>
+            <li><a href="https://wa.me/918141698421" class="hover:text-primary transition-colors">WhatsApp: 918141698421</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div>
+          <h4 class="font-medium text-sm mb-3">Hours</h4>
+          <p class="text-slate-400 text-sm">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-6 border-t border-slate-900/20 text-center text-slate-500 text-sm">
+        <p>2024 Shreeji Dental Clinic Vadodra. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile Hamburger Toggle
+    const hamburger = document.querySelector('header .flex.items-center.gap-3'); // simplified selector
+    const mobileDrawer = document.querySelector('.mobile-drawer');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+    function toggleMobileMenu() {
+      mobileDrawer.classList.toggle('-translate-x-full');
+      document.body.style.overflow = mobileDrawer.classList.contains('-translate-x-full') ? '' : 'hidden';
+    }
+
+    // Attach click listeners
+    document.querySelectorAll('header .flex.items-center.gap-3 button, .mobile-menu-toggle').forEach(el => {
+      el.addEventListener('click', toggleMobileMenu);
+    });
+
+    if (mobileCloseBtn) {
+      mobileCloseBtn.addEventListener('click', toggleMobileMenu);
+    }
+
+    // Close drawer on link click
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('-translate-x-full');
+        document.body.style.overflow = '';
+      });
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver Scroll Reveal
+    document.addEventListener('DOMContentLoaded', function() {
+      const revealElements = document.querySelectorAll('.reveal-on-scroll');
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>
